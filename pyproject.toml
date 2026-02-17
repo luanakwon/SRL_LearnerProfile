@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "NAME_HERE"
+version = "0.1.0"
+description = "Notebooks and code for Submission Pattern to Targets (public toy dataset)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+  { name = "[Your Name]", email = "you@example.com" }
+]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "matplotlib",
+  "seaborn",
+  "xgboost",
+  "notebook",
+  "jupyterlab",
+  "ipywidgets",
+]
+
+[project.optional-dependencies]
+deep = ["tensorflow"]
+torch = ["torch", "skorch"]
+
+[tool.setuptools]
+package-dir = {"" = ""}
