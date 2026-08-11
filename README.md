@@ -90,17 +90,4 @@ python -m nbconvert --to notebook --execute "<notebook.ipynb>" --inplace
 This project is released under the MIT License. See `LICENSE`.
 
 ## How to cite
-
-If you use this code or the toy dataset in a paper, please cite the accompanying publication. A machine-readable citation is provided in `CITATION.cff`.
-
-Example BibTeX (replace placeholders):
-
-```bibtex
-@article{kwon2026submission,
-	title={TITLE},
-	author={Author, [Your Given Name] and Coauthor, [Coauthor Given Name]},
-	journal={arXiv preprint arXiv:YYYY.NNNNN},
-	year={2026},
-	doi={TBD}
-}
-```
+Citation is not ready yet.
